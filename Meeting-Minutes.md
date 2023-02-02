@@ -10,8 +10,5 @@ somethingdank_Sprint1_Meeting2_January27
 - Decided how we will separate the roles
 - Choose the roles of team members and make the user stories for the next meeting.
 
-somethingdank_Sprint1_Meeting4_February2
-- Updated the readme file on GitHub.
-- Solved issues.
-- Posted our user stories and meeting minutes.
+
 
