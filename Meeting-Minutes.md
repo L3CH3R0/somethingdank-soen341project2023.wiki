@@ -1,10 +1,10 @@
 somethingdank_Sprint1_Meeting1_January26
-Introduction to team members
-Decided on the languages we will use: HTML, CSS, PHP, JavaScript
-Decided on the database to be used: SQL
+* Introduction to team members
+* Decided on the languages we will use: HTML, CSS, PHP, JavaScript
+* Decided on the database to be used: SQL
 
 somethingdank_Sprint1_Meeting2_January27
-Created the github repository and added members
-Completed project description
-Decided how we will separate the roles
-Choose the roles of team members and make the user stories for the next meeting.
+* Created the github repository and added members
+* Completed project description
+* Decided how we will separate the roles
+* Choose the roles of team members and make the user stories for the next meeting.
