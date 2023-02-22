@@ -39,3 +39,7 @@
 ### Meeting 3 - February 15
 - Created new [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3ATask+) on GitHub to represent the tasks
 - Assigned tasks to respective team members
+
+### Meeting 4 - February 19
+- Completed adding the [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3ATask+) that represent tasks on GitHub
+- Checked in on everyone's progress and challenges
