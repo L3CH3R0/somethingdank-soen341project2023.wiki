@@ -13,6 +13,11 @@
 
 4. As a student, I want to be able to look through job postings on the platform, so that I can find appropriate job opportunities. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/9)
 
+   - Design view job postings page [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/23)
+   - Retrieve job posting details from the database [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/24)
+   - Design job details page [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/25)
+   - Retrieve job posting details from the database [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/26)
+
 5. As a student, I want the capability to submit applications for job postings on the platform, so that I can let the employer know I am interested in the job posting. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/10)
 
 6. As an administrator, I want the ability to manage job postings, so that I can moderate the job opportunities on the application. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/11)
