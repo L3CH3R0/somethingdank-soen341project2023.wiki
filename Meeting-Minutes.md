@@ -43,3 +43,8 @@
 ### Meeting 4 - February 19
 - Completed adding the [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3ATask+) that represent tasks on GitHub
 - Checked in on everyone's progress and challenges
+
+### Meeting 5 - February 26
+- Checked in on everyone's progress and challenges
+- Frontend team showcased their developed features for feedback and changes
+- Combined the frontend and backend parts that were ready for a specific functionality to ensure compatibility
