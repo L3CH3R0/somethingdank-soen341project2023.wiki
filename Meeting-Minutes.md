@@ -46,5 +46,10 @@
 
 ### Meeting 5 - February 26
 - Checked in on everyone's progress and challenges
-- Frontend team showcased their developed features for feedback and changes
+- Frontend team showcased their developed features for feedback and any necessary changes
 - Combined the frontend and backend parts that were ready for a specific functionality to ensure compatibility
+
+### Meeting 6 - February 28
+- Frontend team presented the fully developed frontend features for feedback and any necessary changes
+- Combined the frontend and backend parts for all functionalities to ensure compatibility
+- Planned how to commit our respective files to GitHub
