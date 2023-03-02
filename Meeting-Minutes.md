@@ -34,7 +34,7 @@
 ### Meeting 2 - February 11
 - Designed database schema for project
 - Researched into development tools to use and setup the environments
-- Continued breaking down user stories into subtasks
+- Continued breaking down user stories into subtasks and assigning story points to them
 
 ### Meeting 3 - February 15
 - Created new [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3ATask+) on GitHub to represent the tasks
