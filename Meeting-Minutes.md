@@ -34,7 +34,7 @@
 ### Meeting 2 - February 11
 - Designed database schema for project
 - Researched into development tools to use and setup the environments
-- Continued breaking down user stories into subtasks and assigning story points to them
+- Continued breaking down user stories into subtasks and assigning story points to them 
 
 ### Meeting 3 - February 15
 - Created new [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3ATask+) on GitHub to represent the tasks
@@ -53,3 +53,10 @@
 - Frontend team presented the fully developed frontend features for feedback and any necessary changes
 - Combined the frontend and backend parts for all functionalities to ensure compatibility
 - Planned how to commit our respective files to GitHub
+
+### Meeting 7 - March 1
+- Updated our [user stories](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories) page to include the identified risks related to the user stories including their probability, impact and countermeasures
+- Created two [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3A%22acceptance+test%22+) to represent our acceptance test suites
+- Successfully completed the assigned [tasks](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3ATask+is%3Aclosed) and closed them
+- Created and merged pull requests [#27](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/27) and [#32](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/32) which adds the feature to allow users build their profile and browse available job postings respectively
+- Closed [Sprint 2](https://github.com/L3CH3R0/somethingdank-soen341project2023/milestone/3) milestone and opened [Sprint 3](https://github.com/L3CH3R0/somethingdank-soen341project2023/milestone/4)
