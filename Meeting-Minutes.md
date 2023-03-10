@@ -65,5 +65,5 @@
 ## Sprint 3 Meetings
 
 ### Meeting 1 - March 9
-- Created two user stories based on the proposed Sprint 3 features
+- Created three new [user stories](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories) based on the proposed Sprint 3 features
 - Broke down appropriate user stories into tasks with story points and assigned team members to them
