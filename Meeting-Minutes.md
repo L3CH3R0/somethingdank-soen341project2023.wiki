@@ -60,3 +60,10 @@
 - Successfully completed the assigned [tasks](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+label%3ATask+is%3Aclosed) and closed them
 - Created and merged pull requests [#27](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/27) and [#32](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/32) which adds the feature to allow users build their profile and browse available job postings respectively
 - Closed [Sprint 2](https://github.com/L3CH3R0/somethingdank-soen341project2023/milestone/3) milestone and opened [Sprint 3](https://github.com/L3CH3R0/somethingdank-soen341project2023/milestone/4)
+
+
+## Sprint 3 Meetings
+
+### Meeting 1 - March 9
+- Created two user stories based on the proposed Sprint 3 features
+- Broke down appropriate user stories into tasks with story points and assigned team members to them
