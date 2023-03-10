@@ -1,5 +1,8 @@
 1. As an employer, I want to be able to add job offers to the application so that I can attract prospective job seekers. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/6)
 
+   - Design job postings page
+   - Store job postings by employer in database
+
 2. As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/7)
 
 3. As a student, I want the ability to build a profile on the platform, so that employers can discover and assess my qualifications. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/8)
@@ -52,5 +55,22 @@ Tailor your applications: Instead of applying to as many job postings as possibl
 
 5. As a student, I want the capability to submit applications for job postings on the platform, so that I can let the employer know I am interested in the job posting. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/10)
 
+   - Design apply to job posting button
+   - Store submitted applications in database
+
 6. As an administrator, I want the ability to manage job postings, so that I can moderate the job opportunities on the application. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/11)
 
+7. As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date.
+
+   - Design edit job posting button
+   - Modify job posting on the backend
+
+8. As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings.
+
+   - Design delete job posting button
+   - Remove job posting from database
+
+9. As a student, I want to be informed if I am selected for an interview, so that I can let the employer know I am interested in the job posting.
+
+   - Send an email to the candidate chosen for the interview
+   - Allow user to see the job postings they have been chosen to interview for
