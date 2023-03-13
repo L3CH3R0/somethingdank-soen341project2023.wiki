@@ -29,7 +29,12 @@
 
 ### Meeting 1 - February 8
 - Planning out Sprint 2 based on prompt and discussing how to move forward
-- Selected user stories to do and broke them down into subtasks and assigned story points to them
+- Selected user stories to do and broke them down into subtasks and assigned story points to them. Tasks that would take:
+   - A few minutes were assigned 1 story points as they had little complexity and no risk/uncertainty
+   - A few hours were assigned 2 story points as they had little complexity and no risk/uncertainty
+   - A day were assigned 3 story points as they had low complexity and low risk/uncertainty
+   - A few day were assigned 4 story points as they had medium complexity and moderate risk/uncertainty
+   - A week were assigned 5 story points as they had medium complexity and moderate risk/uncertainty but took severe effort
 
 ### Meeting 2 - February 11
 - Designed database schema for project
@@ -67,3 +72,7 @@
 ### Meeting 1 - March 9
 - Created three new [user stories](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories) based on the proposed Sprint 3 features
 - Broke down appropriate user stories into tasks with story points and assigned team members to them
+
+### Meeting 2 - March 11
+- Added new [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3Atask+milestone%3A%22Sprint+3%22) that represent tasks. Added the tasks with their story points
+- Decided on the essential fields that we would want for the employer table. The relevant issue is available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/33)
