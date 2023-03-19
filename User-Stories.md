@@ -5,6 +5,9 @@
 
 2. As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/7)
 
+   - Design modal for employers to view who has applied to a job
+   - Retrieve job applicants from database
+
 3. As a student, I want the ability to build a profile on the platform, so that employers can discover and assess my qualifications. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/8)
 
    - Design create profile page [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/17)
