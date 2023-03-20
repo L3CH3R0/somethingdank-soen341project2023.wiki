@@ -1,7 +1,11 @@
 1. As an employer, I want to be able to add job offers to the application so that I can attract prospective job seekers. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/6)
 
-   - Design job postings page
-   - Store job postings by employer in database
+   - Design job postings page (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/36)
+   - Retrieve job postings made by employers from the database (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/37)
+   - Design add job postings modal (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/38)
+   - Store job postings by employer in database (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/39)
+
+   The total number of story points for this user story is 2 + 2 + 2 + 2 = 8 story points
 
 2. As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/7)
 
@@ -63,15 +67,17 @@ Tailor your applications: Instead of applying to as many job postings as possibl
 
 6. As an administrator, I want the ability to manage job postings, so that I can moderate the job opportunities on the application. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/11)
 
-7. As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date.
+7. As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/40)
 
-   - Design edit job posting button
-   - Modify job posting on the backend
+   - Design edit job posting modal (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/41)
+   - Modify job posting on the backend (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/41)
 
-8. As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings.
+   The total number of story points for this user story is 2 + 2 = 4 story points
 
-   - Design delete job posting button
-   - Remove job posting from database
+8. As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/43)
+
+   - Design delete job posting modal (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/44)
+   - Remove job posting from database (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/45)
 
 9. As a student, I want to be informed if I am selected for an interview, so that I can let the employer know I am interested in the job posting.
 
