@@ -70,9 +70,35 @@
 ## Sprint 3 Meetings
 
 ### Meeting 1 - March 9
-- Created three new [user stories](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories) based on the proposed Sprint 3 features
-- Broke down appropriate user stories into tasks with story points and assigned team members to them
+- Created three new [user stories](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories) based on the proposed Sprint 3 features. The new user stories created include:
+   - US-07 As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date.
+   - US-08 As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings.
+   - US-09 As a student, I want to be informed if I am selected for an interview, so that I can let the employer know I am interested in the job posting.
+
+- Broke down user stories US-01, US-07, US-08, US-05, US-02, and US-09 into tasks with story points and assigned team members to them. The tasks assigned under the user stories are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories). The main tasks under them included designing the frontend interface as well as modifying the database on the backend.
+
 
 ### Meeting 2 - March 11
-- Added new [issues](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3Atask+milestone%3A%22Sprint+3%22) that represent tasks. Added the tasks with their story points
-- Decided on the essential fields that we would want for the employer table. The relevant issue is available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/33)
+
+- Added the following tasks as issues with their respective story points:
+   - T-0.d Design table schema to store employer details and jobs applications (2 story points) [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/33)
+   - T-0.e Design employer login, signup and dashboard pages (2 story points) [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/34)
+   - T-0.f Implement login and signup backend logic (3 story points)  [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/35)
+
+- Discussed the essential fields that we would want for the employer table. The relevant issue and final conclusion is available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/33)
+
+
+### Meeting 3 - March 16
+
+- Added the following tasks as issues with their respective story points under the following user stories
+   - US-01 As an employer, I want to be able to add job postings to the application so that I can attract prospective job seekers. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-01+label%3Atask)
+   - US-07 As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-07+label%3Atask)
+   - US-08 As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-08+label%3Atask)
+   - US-05 As a student, I want to be able to submit applications for job postings on the platform, so that I can let the employer know I am interested in the job posting. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-05+label%3Atask)
+
+
+### Meeting 4 - March 19
+
+- Added the following tasks as issues with their respective story points under the following user stories
+   - US-02 As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-02+label%3Atask)
+   - US-09 As a student, I want to be informed if I am selected for an interview, so that I can prepare for it and make necessary arrangements. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-09+label%3Atask)
