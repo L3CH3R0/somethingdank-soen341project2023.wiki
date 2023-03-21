@@ -74,7 +74,7 @@ Tailor your applications: Instead of applying to as many job postings as possibl
 7. As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/40)
 
    - Design edit job posting modal (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/41)
-   - Modify job posting on the backend (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/41)
+   - Modify job posting on the backend (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/42)
 
    The total number of story points for this user story is 2 + 2 = 4 story points
 
