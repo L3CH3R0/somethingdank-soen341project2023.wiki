@@ -9,8 +9,10 @@
 
 2. As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/7)
 
-   - Design modal for employers to view who has applied to a job
-   - Retrieve job applicants from database
+   - Design modal for employers to view who has applied to a job (2 story point) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/48)
+   - Retrieve job applicants from database (2 story point) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/49)
+
+   The total number of story points for this user story is 2 + 2 = 4 story points
 
 3. As a student, I want the ability to build a profile on the platform, so that employers can discover and assess my qualifications. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/8)
 
@@ -62,8 +64,10 @@ Tailor your applications: Instead of applying to as many job postings as possibl
 
 5. As a student, I want the capability to submit applications for job postings on the platform, so that I can let the employer know I am interested in the job posting. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/10)
 
-   - Design apply to job posting button
-   - Store submitted applications in database
+   - Design apply button (1 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/46)
+   - Store submitted applications in database (3 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/47)
+
+   The total number of story points for this user story is 1 + 3 = 4 story points
 
 6. As an administrator, I want the ability to manage job postings, so that I can moderate the job opportunities on the application. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/11)
 
@@ -79,7 +83,10 @@ Tailor your applications: Instead of applying to as many job postings as possibl
    - Design delete job posting modal (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/44)
    - Remove job posting from database (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/45)
 
-9. As a student, I want to be informed if I am selected for an interview, so that I can let the employer know I am interested in the job posting.
+   The total number of story points for this user story is 2 + 2 = 4 story points
 
-   - Send an email to the candidate chosen for the interview
-   - Allow user to see the job postings they have been chosen to interview for
+9. As a student, I want to be informed if I am selected for an interview, so that I can prepare for it and make necessary arrangements. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/50)
+
+   - Allow employers to send email to students (3 story point) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/51)
+
+   The total number of story points for this user story is 3 story points
