@@ -70,12 +70,17 @@
 ## Sprint 3 Meetings
 
 ### Meeting 1 - March 9
+
+During the meeting, the team discussed the implementation of the employer's portal and job applications. The plan is to replicate and expand on the existing implementation for students, allowing employers to add, edit, and delete job postings and view candidates who have applied. When a student applies, their details will show up in the view candidate modal. The employers will be able to view their resumes and send emails to selected candidates. The team agreed on the necessary tasks items to implement these features.
+
+Other works done:
+
 - Created three new [user stories](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories) based on the proposed Sprint 3 features. The new user stories created include:
    - US-07 As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date.
    - US-08 As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings.
    - US-09 As a student, I want to be informed if I am selected for an interview, so that I can let the employer know I am interested in the job posting.
 
-- Broke down user stories US-01, US-07, US-08, US-05, US-02, and US-09 into tasks with story points and assigned team members to them. The tasks assigned under the user stories are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories). The main tasks under them included designing the frontend interface as well as modifying the database on the backend.
+- Broke down user stories [US-01](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/6), [US-07](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/40), [US-08](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/43), [US-05](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/10), [US-02](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/7), and [US-09](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/50) into tasks with story points and assigned team members to them. The tasks assigned under the user stories are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories). The main tasks under them included designing the frontend interface as well as modifying the database on the backend.
 
 
 ### Meeting 2 - March 11
