@@ -96,14 +96,14 @@ Other works done:
 ### Meeting 3 - March 16
 
 - Added the following tasks as issues with their respective story points under the following user stories
-   - US-01 As an employer, I want to be able to add job postings to the application so that I can attract prospective job seekers. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-01+label%3Atask)
-   - US-07 As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-07+label%3Atask)
-   - US-08 As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-08+label%3Atask)
-   - US-05 As a student, I want to be able to submit applications for job postings on the platform, so that I can let the employer know I am interested in the job posting. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-05+label%3Atask)
+   - US-01 As an employer, I want to be able to add job postings to the application so that I can attract prospective job seekers. The tasks created for US-01 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-01+label%3Atask)
+   - US-07 As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date. The tasks created for US-07 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-07+label%3Atask)
+   - US-08 As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings. The tasks created for US-08 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-08+label%3Atask)
+   - US-05 As a student, I want to be able to submit applications for job postings on the platform, so that I can let the employer know I am interested in the job posting. The tasks for US-05 created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-05+label%3Atask)
 
 
 ### Meeting 4 - March 19
 
 - Added the following tasks as issues with their respective story points under the following user stories
-   - US-02 As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-02+label%3Atask)
-   - US-09 As a student, I want to be informed if I am selected for an interview, so that I can prepare for it and make necessary arrangements. The tasks created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-09+label%3Atask)
+   - US-02 As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. The tasks created for US-02 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-02+label%3Atask)
+   - US-09 As a student, I want to be informed if I am selected for an interview, so that I can prepare for it and make necessary arrangements. The tasks created for US-09 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-09+label%3Atask)
