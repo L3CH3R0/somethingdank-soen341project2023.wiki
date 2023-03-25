@@ -32,7 +32,7 @@
    - Retrieve and update student profile details from the database [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/22)
 
 
-**RISK MANAGEMENT**
+## Risk Management
 
 1. Privacy risks: The platform may collect and store personal information, which may be vulnerable to unauthorized access, use, or disclosure, potentially leading to identity theft, fraud, harassment, or discrimination. **Probability: High. Impact: High.**
 
@@ -40,7 +40,8 @@
 
 3. Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise your data or devices, potentially leading to financial loss, data breaches, or system failures. **Probability: Moderate. Impact: High. **
 
-**Two countermeasures that could help mitigate these risks are:**
+
+### Two countermeasures that could help mitigate these risks are:
 
 Control your privacy settings: Review and adjust your privacy settings to limit the amount and type of personal information that is visible to others on the platform. Be cautious about sharing sensitive or confidential information, such as your Social Security number, birth date, or home address. Use strong passwords, two-factor authentication, and encryption tools to protect your account from unauthorized access or theft. Regularly monitor your profile and activity for any signs of suspicious or malicious behavior.
 Build a strong reputation: Ensure that your profile is accurate, up-to-date, and well-presented. Use professional language, tone, and style that showcases your skills, experience, and achievements. Provide relevant and verifiable references, endorsements, or certifications that attest to your qualifications and credibility. Avoid any content or behavior that could be perceived as inappropriate, offensive, or unprofessional. Regularly update and improve your profile based on feedback or performance metrics.
@@ -59,12 +60,12 @@ Security risks: The platform may be vulnerable to hacking, malware, or phishing 
    - Design job details page [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/25)
    - Retrieve job posting details from the database [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/26)
 
-**RISK MANAGEMENT**
+## Risk Management
 
 1. Scam risks: Some job postings may be fake, fraudulent, or deceptive, aimed at stealing your personal information, money, or identity, potentially leading to financial loss, identity theft, or reputational damage. **Probability: Moderate. Impact: High.**
 2. Competition risks: Some job postings may attract a large number of applicants, making it more challenging for you to stand out from the competition and secure the job, potentially leading to missed opportunities, frustration, or low morale. **Probability: High. Impact: Moderate.**
 
-**Two countermeasures that could help mitigate these risks are:**
+### Two countermeasures that could help mitigate these risks are:
 
 Verify the legitimacy of job postings: Before applying to a job posting, research the employer, job description, salary range, and other details to ensure that the job is genuine and matches your qualifications and expectations. Look for reviews, ratings, or feedback from other candidates or employees who have worked with the employer or in a similar job. Avoid job postings that require you to provide sensitive or personal information upfront or ask you to pay a fee or deposit for the job.
 
