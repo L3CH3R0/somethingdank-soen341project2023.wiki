@@ -107,3 +107,32 @@ Other works done:
 - Added the following tasks as issues with their respective story points under the following user stories
    - US-02 As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. The tasks created for US-02 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-02+label%3Atask)
    - US-09 As a student, I want to be informed if I am selected for an interview, so that I can prepare for it and make necessary arrangements. The tasks created for US-09 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-09+label%3Atask)
+
+
+
+### Meeting 5 - March 24
+
+Attendees: All members (Abdel and Kadir joined online)
+
+Agenda: 
+
+- Discuss progress made on project
+- Review pull requests for Sprint 3
+- Plan for next meeting
+
+Discussion:
+
+The meeting began with a review of the pull requests that were made by team members for Sprint 3. Two pull requests were made for implementing register, login, and home functionality for employers (done by Paul and Kadir available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/52)) and implementing the functionality of allowing employers to view job postings they made (done by Emeka and Abdel available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/53)). The pull requests were successfully merged to the main branch by other team members after reviewing and giving feedback.
+
+The team agreed to meet again to complete fixing the remaining issues and merging the remaining pull requests. One of the [pull requests](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/54) that was made by Paul that was to allow employers post their jobs was open by the end of the meeting. The team agreed to review this pull request first in the next meeting.
+
+
+Action Items:
+
+- Configure GitHub to work with continuous testing
+- Fix remaining issues in the project
+- Create and merge the remaining pull requests
+- Write acceptance tests and risk management for the user stories that do not have them
+
+
+Next meeting: March 25th, Online
