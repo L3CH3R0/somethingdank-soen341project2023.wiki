@@ -9,6 +9,19 @@
 
    The total number of story points for this user story is 2 + 2 + 2 + 2 = 8 story points
 
+## Risk Management
+
+Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise the job offers, potentially leading to financial loss, data breaches, or system failures. Probability: High. Impact: High.
+
+Legal risks: The job offers may contain inaccurate, discriminatory, or misleading information, which may violate labor laws, regulations, or ethical standards, potentially leading to legal disputes, fines, or reputational damage. Probability: Moderate. Impact: High.
+Reputation risks: The job offers may contain inappropriate, offensive, or unprofessional language, tone, or content, which may harm your reputation, credibility, or brand image. Probability: Moderate. Impact: High.
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement secure access and authentication protocols: Implement strong access control measures, such as secure login procedures, role-based permissions, and encryption tools to protect the job offers from unauthorized access or theft. Regularly update and test the platform's security features to ensure they are robust and effective against the latest threats. Train your employees on cybersecurity best practices, such as avoiding phishing scams, using strong passwords, and reporting suspicious activities promptly.
+
+Comply with labor laws and ethical standards: Ensure that the job offers comply with relevant labor laws, regulations, and ethical standards, such as equal employment opportunity, minimum wage, and anti-discrimination policies. Use clear, concise, and factual language in the job descriptions, avoiding any subjective or discriminatory criteria. Provide accurate and up-to-date information on job requirements, qualifications, and benefits, to attract qualified and motivated candidates. Regularly review and update the job offers based on feedback or performance metrics to improve their effectiveness and relevance.
+
 
 # User Story 2
 
@@ -18,6 +31,18 @@
    - Retrieve job applicants from database (2 story point) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/49)
 
    The total number of story points for this user story is 2 + 2 = 4 story points
+
+## Risk Management
+
+Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise the job applicants' personal information, potentially leading to financial loss, data breaches, or identity theft. Probability: High. Impact: High.
+
+Legal risks: The employer may unintentionally discriminate against qualified candidates based on protected characteristics, such as age, race, gender, or religion, potentially leading to legal disputes, fines, or reputational damage. Probability: Moderate. Impact: High.
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement strong data protection measures: Implement robust data protection measures, including secure login procedures, role-based permissions, and encryption tools to safeguard job applicants' personal information. Regularly update and test the platform's security features, comply with data protection laws, and ensure the privacy and rights of applicants are protected.
+
+Ensure fair and unbiased candidate selection: Ensure fair and unbiased candidate selection by using clear and objective selection criteria based on job-related qualifications, skills, and experience. Train recruiters and hiring managers on diversity and inclusion best practices and regularly monitor hiring metrics to identify and address potential issues.
 
 
 # User Story 3
@@ -31,15 +56,13 @@
    - Design edit student profile page [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/21)
    - Retrieve and update student profile details from the database [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/22)
 
-
 ## Risk Management
 
-1. Privacy risks: The platform may collect and store personal information, which may be vulnerable to unauthorized access, use, or disclosure, potentially leading to identity theft, fraud, harassment, or discrimination. **Probability: High. Impact: High.**
+1. Privacy risks: The platform may collect and store personal information, which may be vulnerable to unauthorized access, use, or disclosure, potentially leading to identity theft, fraud, harassment, or discrimination. Probability: High. Impact: High.
 
-2. Reputation risks: The profile may contain inaccurate, misleading, or inappropriate information, which may harm your reputation, credibility, or employability. **Probability: Moderate. Impact: High.**
+2. Reputation risks: The profile may contain inaccurate, misleading, or inappropriate information, which may harm your reputation, credibility, or employability. Probability: Moderate. Impact: High.
 
-3. Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise your data or devices, potentially leading to financial loss, data breaches, or system failures. **Probability: Moderate. Impact: High. **
-
+3. Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise your data or devices, potentially leading to financial loss, data breaches, or system failures. Probability: Moderate. Impact: High.
 
 ### Two countermeasures that could help mitigate these risks are:
 
@@ -62,8 +85,8 @@ Security risks: The platform may be vulnerable to hacking, malware, or phishing 
 
 ## Risk Management
 
-1. Scam risks: Some job postings may be fake, fraudulent, or deceptive, aimed at stealing your personal information, money, or identity, potentially leading to financial loss, identity theft, or reputational damage. **Probability: Moderate. Impact: High.**
-2. Competition risks: Some job postings may attract a large number of applicants, making it more challenging for you to stand out from the competition and secure the job, potentially leading to missed opportunities, frustration, or low morale. **Probability: High. Impact: Moderate.**
+1. Scam risks: Some job postings may be fake, fraudulent, or deceptive, aimed at stealing your personal information, money, or identity, potentially leading to financial loss, identity theft, or reputational damage. Probability: Moderate. Impact: High.
+2. Competition risks: Some job postings may attract a large number of applicants, making it more challenging for you to stand out from the competition and secure the job, potentially leading to missed opportunities, frustration, or low morale. Probability: High. Impact: Moderate.
 
 ### Two countermeasures that could help mitigate these risks are:
 
@@ -81,6 +104,20 @@ Tailor your applications: Instead of applying to as many job postings as possibl
 
    The total number of story points for this user story is 1 + 3 = 4 story points
 
+## Risk Management
+
+Risk Management:
+
+Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise the personal information of students, potentially leading to financial loss, identity theft, or reputation damage. Probability: High. Impact: High.
+
+Technical risks: The platform may experience technical issues, system failures, or compatibility problems, which may delay or interrupt the application process, potentially leading to frustration, missed opportunities, or lost productivity. Probability: Moderate. Impact: Moderate.
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement strong data protection measures: Implement robust data protection measures, including secure login procedures, role-based permissions, and encryption tools, to protect students' personal information from unauthorized access or theft. Regularly update and test the platform's security features and comply with data protection laws and regulations in Quebec to safeguard the privacy and rights of students.
+
+Ensure a smooth and efficient application process: Design a user-friendly and intuitive interface with clear instructions and guidance for students to submit complete and accurate applications easily. Test the platform's functionality and compatibility with different devices and browsers to ensure a smooth experience. Continuously improve the application process based on user feedback and performance metrics.
+
 
 # User Story 6
 
@@ -97,6 +134,26 @@ Tailor your applications: Instead of applying to as many job postings as possibl
    The total number of story points for this user story is 2 + 2 = 4 story points
 
 
+## Risk Management
+
+Data security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise the job postings and potentially lead to data breaches or financial loss. Probability: High. Impact: High.
+
+Accuracy risks: Editing job postings without proper review or approval may lead to inaccuracies or misleading information, which may cause confusion, frustration, or legal disputes with applicants. Probability: Moderate. Impact: High.
+
+
+Implement secure access and authentication protocols: Implement strong access control measures, such as secure login procedures, role-based permissions, and encryption tools, to protect job postings from unauthorized access or theft. Regularly update and test the platform's security features to ensure they are effective against the latest threats. Train employees on cybersecurity best practices, such as avoiding phishing scams, using strong passwords, and reporting suspicious activities promptly.
+
+Establish an editing and review process: Set up a process for editing job postings that includes proper review and approval by authorized personnel. Develop clear guidelines and standards for job postings to ensure accurate and relevant information is included. Maintain a log of changes made to job postings and establish an audit trail to trace any modifications.
+
+Regularly monitor and evaluate the effectiveness of the job postings: Monitor the performance of job postings, including the number of views, applications, and hires, to evaluate their effectiveness. Use the data to make informed decisions about editing or removing job postings to keep them up to date and relevant.
+
+## Two countermeasures that could help mitigate these risks are:
+
+Implement secure access and authentication protocols: This includes implementing strong access control measures such as secure login procedures, role-based permissions, and encryption tools to protect job postings from unauthorized access or theft. Regularly updating and testing the platform's security features and training employees on cybersecurity best practices can also help to prevent potential security breaches.
+
+Establish a review process: Set clear guidelines for job postings and develop a process for editing and approving them. Maintain a log of changes and regularly evaluate the postings' effectiveness to keep them up to date and relevant.
+
+
 # User Story 8
 
 8. As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/43)
@@ -106,11 +163,43 @@ Tailor your applications: Instead of applying to as many job postings as possibl
 
    The total number of story points for this user story is 2 + 2 = 4 story points
 
+## Risk Management
+
+Data loss risk: Deleting job postings from the application may cause accidental deletion of relevant data or may cause data loss if not backed up regularly, leading to disruption of the recruitment process or loss of important information. Probability: Moderate. Impact: High.
+
+Legal risks: The job postings may contain information that is required to be retained for compliance with legal or regulatory requirements. Deleting such postings may lead to potential legal disputes, fines, or reputational damage. Probability: Low. Impact: High.
+
+Reputation risks: Inappropriate or hasty deletion of job postings may harm the employer's reputation, credibility, or brand image by sending the wrong message to potential job seekers or affecting the organization's transparency. Probability: Moderate. Impact: High.
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement access control and backup measures: Implement access control measures, such as role-based permissions and user authentication, to ensure that only authorized personnel can delete job postings. Implement backup procedures and conduct regular data backups to prevent data loss in case of accidental deletion.
+
+Comply with legal requirements and ethical standards: Ensure that all job postings comply with legal requirements and ethical standards, such as non-discrimination policies, and that they are retained for the required period. Provide clear and transparent communication to potential job seekers regarding the reasons for deleting job postings, and avoid hasty or inappropriate deletion of job postings that may harm the employer's reputation or credibility.
+
 
 # User Story 9
 
 9. As a student, I want to be informed if I am selected for an interview, so that I can prepare for it and make necessary arrangements. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/50)
 
    - Allow employers to send email to students (3 story point) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/51)
+   - Design job applications page for students (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/55)
+   - Retrieve job applications from database (3 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/56)
 
-   The total number of story points for this user story is 3 story points
+   The total number of story points for this user story is 3 + 2 + 3 = 8 story points
+
+
+## Risk Management
+
+Technology risks: The notification system may experience technical issues or errors, such as system crashes, delays, or malfunctions, which may prevent or delay the delivery of interview invitations, potentially causing inconvenience or frustration to the student. Probability: Moderate. Impact: Moderate.
+
+Communication risks: The notification system may fail to communicate important details, such as interview dates, times, locations, or instructions, accurately or clearly, which may confuse or mislead the student, potentially leading to missed opportunities or mistakes. Probability: Moderate. Impact: Moderate.
+
+Scheduling risks: The interview scheduling process may face unforeseen challenges, such as conflicting schedules, unexpected cancellations, or logistical issues, which may disrupt or delay the interview process, potentially causing inconvenience or disappointment to the student. Probability: Low. Impact: Moderate.
+
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement a reliable notification system: Implement a notification system that is reliable, fast, and user-friendly, to ensure that interview invitations and relevant details are communicated accurately and promptly. Use multiple channels, such as email, SMS, or mobile notifications, to increase the chances of successful delivery and provide alternative options for students who may have issues with a specific channel.
+
+Provide clear and concise interview information: Provide clear and concise information about interview dates, times, locations, and instructions, to ensure that students are well informed and prepared for the interview process. Use plain language and avoid technical jargon or ambiguity, to minimize the risk of confusion or misinterpretation. Provide additional resources, such as interview tips or frequently asked questions, to help students prepare for the interview.
