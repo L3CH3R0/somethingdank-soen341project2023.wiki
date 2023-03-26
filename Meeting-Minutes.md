@@ -159,8 +159,10 @@ The team agreed to start by conducting a code review and fixing any issues that 
 
 ### Action Items:
 
-- Conduct a code review and fix any issues found
-- Prioritize the remaining issues and assign them to team members
-- Meet again to review progress and pull requests made
+* Complete final coding for the system
+* Conduct a code review and fix any issues found
+* Conduct thorough testing of the system
+* Address all user acceptance tests issues
+* Plan for deployment of the system in the next meeting
 
 ### Next meeting: TBD
