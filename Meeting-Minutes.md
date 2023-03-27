@@ -71,56 +71,96 @@
 
 ## Meeting 1 - March 9
 
-During the meeting, the team discussed the implementation of the employer's portal and job applications. The plan is to replicate and expand on the existing implementation for students, allowing employers to add, edit, and delete job postings and view candidates who have applied. When a student applies, their details will show up in the view candidate modal. The employers will be able to view their resumes and send emails to selected candidates. The team agreed on the necessary tasks items to implement these features.
+### Agenda
 
-Other works done:
+- Discuss the implementation of the employer's portal and job applications
+- Identify necessary tasks for the implementation of these features
 
-- Created three new [user stories](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories) based on the proposed Sprint 3 features. The new user stories created include:
-   - US-07 As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date.
-   - US-08 As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings.
-   - US-09 As a student, I want to be informed if I am selected for an interview, so that I can let the employer know I am interested in the job posting.
 
-- Broke down user stories [US-01](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/6), [US-07](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/40), [US-08](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/43), [US-05](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/10), [US-02](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/7), and [US-09](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/50) into tasks with story points and assigned team members to them. The tasks assigned under the user stories are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/wiki/User-Stories). The main tasks under them included designing the frontend interface as well as modifying the database on the backend.
+### Discussion
+
+During the first meeting, the team discussed the implementation of the employer's portal and job applications. The team agreed to expand on the existing implementation for students, allowing employers to add, edit, and delete job postings and view candidates who have applied. The team also discussed the necessary tasks to implement these features, including designing the necessary UI elements, creating backend logic for storing and retrieving data from the database, and implementing an email system for employers to communicate with selected candidates.
+
+### Action Items
+
+- Each member begin to look into the implementation of their respective tasks.
+
+### Next meeting: March 11th, Online
 
 
 ## Meeting 2 - March 11
 
-- Added the following tasks as issues with their respective story points:
-   - T-0.d Design table schema to store employer details and jobs applications (2 story points) [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/33)
-   - T-0.e Design employer login, signup and dashboard pages (2 story points) [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/34)
-   - T-0.f Implement login and signup backend logic (3 story points)  [View Issue](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/35)
+### Agenda
 
-- Discussed the essential fields that we would want for the employer table. The relevant issue and final conclusion is available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/33)
+* Review progress on T-0.d, T-0.e, T-0.f, and T-03.a
+* Share designs and get feedback
+* Discuss any challenges encountered and possible solutions
+
+### Discussion
+
+Emeka shared the completed table schema for employee details and job applications, while Paul presented the designs for employer login, signup, and dashboard pages. Kadir also demonstrated the implemented backend logic for user authentication. Abdelaziz showcased the designs for job postings page, and everyone provided feedback on the designs presented. The team discussed challenges Kadir faced with user authentication for employers and students. Possible solutions were brainstormed and will be revisited in the next meeting after implementation and testing.
+
+### Action Items
+
+* Paul to make necessary changes to the design based on the feedback received
+* Kadir to update team on the challenge he encountered
+* Abdelaziz and Emeka to start working on T-03.b and T-03.c respectively
+
+### Next meeting: March 16th, Online
 
 
 ## Meeting 3 - March 16
 
-- Added the following tasks as issues with their respective story points under the following user stories
-   - US-01 As an employer, I want to be able to add job postings to the application so that I can attract prospective job seekers. The tasks created for US-01 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-01+label%3Atask)
-   - US-07 As an employer, I want to be able to edit job postings on the application so that I can keep the job postings up to date. The tasks created for US-07 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-07+label%3Atask)
-   - US-08 As an employer, I want to be able to delete job postings on the application so that I can remove any outdated or irrelevant postings. The tasks created for US-08 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-08+label%3Atask)
-   - US-05 As a student, I want to be able to submit applications for job postings on the platform, so that I can let the employer know I am interested in the job posting. The tasks for US-05 created are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-05+label%3Atask)
+### Agenda
+
+* Review progress on T-03.b, T-03.c, T-03.d, T-04.a, and T-05.a
+* Share designs and get feedback
+* Discuss any challenges encountered and possible solutions
+
+### Discussion
+
+Emeka demonstrated the backend code for retrieving job postings from the database, while Paul and Abdelaziz presented the designs for add job postings modal and edit job posting modal respectively. Paul also showcased the implemented backend logic for storing job postings in the database. Jeremy shared the designs for the delete job posting modal and everyone provided feedback on the designs presented.
+
+### Action Items
+
+* Abdelaziz to help Jeremy resolve the challenges he encountered
+* Emeka to start working on T-06.b
+
+### Next meeting: March 19th, Online
 
 
 ## Meeting 4 - March 19
 
-- Added the following tasks as issues with their respective story points under the following user stories
-   - US-02 As an employer, I want the capability to choose applicants who have already submitted an application for a job opening so that I can schedule an interview and progress in the hiring process. The tasks created for US-02 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-02+label%3Atask)
-   - US-09 As a student, I want to be informed if I am selected for an interview, so that I can prepare for it and make necessary arrangements. The tasks created for US-09 are available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues?q=is%3Aissue+is%3Aopen+label%3AUS-09+label%3Atask)
+### Agenda
 
+* Review progress on T-05.b, T-06.a, T-06.b, T-07.a, T-07.b, T-08.a, T-08.b, and T-08.c
+* Share designs and get feedback
+* Discuss any challenges encountered and possible solutions
+* Finalize the project and test
+
+### Discussion
+
+Paul demonstrated the implemented backend code for removing job postings from the database, while Abdelaziz showcased the designed apply button. Emeka shared the backend code for storing submitted applications in the database, and Kadir showcased the designed icon for employers to email students. Ishai presented the designs for the job applications page for students and the logic for retrieving job applications from the database. The team reviewed the project and tested all functionalities to ensure they were working correctly and compatible with one another.
+
+At the end of the meeting, the team also discussed how they were going to push the code onto GitHub. They agreed that they would create a new branch for the project and that each team member would be responsible for pushing their changes to the branch. The team also decided on a code review process, where each team member would review the code changes of another team member before merging into the main branch.
+
+### Action Items
+
+* Create a new repository for the project on GitHub
+* Develop a code review process where each team member would review the code changes of another team member before merging into the main branch
+
+### Next meeting: March 24th, Online
 
 
 ## Meeting 5 - March 24
 
-Attendees: All members (Abdel and Kadir joined online)
-
-### Agenda: 
+### Agenda
 
 - Discuss progress made on project
 - Review pull requests for Sprint 3
 - Plan for next meeting
 
-### Discussion:
+### Discussion
 
 The meeting began with a review of the pull requests that were made by team members for Sprint 3. Two pull requests were made for implementing register, login, and home functionality for employers (done by Paul and Kadir available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/52)) and implementing the functionality of allowing employers to view job postings they made (done by Emeka and Abdel available [here](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/53)). The pull requests were successfully merged to the main branch by other team members after reviewing and giving feedback.
 
@@ -138,8 +178,6 @@ The team agreed to meet again to complete fixing the remaining issues and mergin
 
 
 ## Meeting 6 - March 25
-
-Attendees: All members
 
 ### Agenda:
 
