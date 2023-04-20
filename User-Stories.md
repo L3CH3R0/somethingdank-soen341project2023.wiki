@@ -128,6 +128,27 @@ Ensure a smooth and efficient application process: Design a user-friendly and in
 
 6. As an administrator, I want the ability to manage job postings, so that I can moderate the job opportunities on the application. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/11)
 
+0 story points as Django has built-in admin interface that allows for the management of the data used throughout our application.
+
+## Risk Management
+
+Risk Management:
+
+Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise the job postings, potentially leading to financial loss, data breaches, or system failures. Probability: High. Impact: High.
+
+Legal risks: The job postings may contain inaccurate, misleading, or false information, which may violate labor laws, regulations, or ethical standards, potentially leading to legal disputes, fines, or reputational damage. Probability: Moderate. Impact: High.
+
+Reputation risks: The job postings may contain inappropriate, offensive, or discriminatory language, tone, or content, which may harm your reputation, credibility, or brand image. Probability: Moderate. Impact: High.
+
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement secure access and authentication protocols: Implement strong access control measures, such as secure login procedures, role-based permissions, and encryption tools to protect the job postings from unauthorized access or theft. Regularly update and test the platform's security features to ensure they are robust and effective against the latest threats. Train your employees on cybersecurity best practices, such as avoiding phishing scams, using strong passwords, and reporting suspicious activities promptly.
+
+Establish clear guidelines and review process: Establish clear guidelines for job postings, such as requirements, qualifications, and job descriptions, and ensure they are compliant with labor laws, regulations, and ethical standards. Establish a review process to screen job postings for accuracy, relevance, and appropriateness, and assign a dedicated team or individual to moderate and monitor job postings for compliance and quality control.
+
+Implement reporting and feedback mechanisms: Implement reporting and feedback mechanisms for job postings, such as flagging, reporting, or rating options, to allow users to report any inappropriate or inaccurate job postings promptly. Ensure that the reporting and feedback mechanisms are easy to use, confidential, and responsive, and that the platform responds promptly to any user reports or feedback.
+
 
 # User Story 7
 
