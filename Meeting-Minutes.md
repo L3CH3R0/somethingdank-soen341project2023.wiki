@@ -204,3 +204,89 @@ The team agreed to start by conducting a code review and fixing any issues that 
 * Plan for deployment of the system in the next meeting
 
 ### Next meeting: TBD
+
+
+# Sprint 4 Meetings
+
+## Meeting 1 - March 30th
+
+### Agenda:
+
+* Discuss Sprint 4 deliverables
+* Assign tasks for profile management for employers, adding acceptance tests for new user stories, and bug fixing
+* Django handles profile management for admins
+
+### Discussion:
+
+The team discussed the tasks required for Sprint 4, which included implementing profile management for employers, adding two new acceptance tests for the new user stories, and searching and repairing bugs. Paul was assigned to handle profile management for employers (tasks T-09.a, T-09.b, T-09.c), Emeka was tasked with using SonarQube to find and fix bugs (task T-0.h), and Jeremy with adding new test cases (task T-0.g). The remaining team members were tasked with writing acceptance tests. It was noted that Django handles profile management for admins.
+
+### Action Items:
+
+* Paul to update progress in the next meeting
+
+
+## Meeting 2 - April 11th
+
+### Agenda:
+
+* Update on Paul's progress
+* Begin working on content for final presentation
+* Share presentation with team members
+
+### Discussion:
+
+Paul provided an update on his progress with implementing profile management for employers. The team then began working on the content for the final presentation and shared it amongst each other.
+
+### Action Items:
+
+* Next meeting will be to rehearse the slides
+
+
+## Meeting 3 - April 13th
+
+### Agenda:
+
+* Rehearse final presentation slides
+
+### Discussion:
+
+The team rehearsed the final presentation slides.
+
+### Action Items:
+
+* Next meeting will be to start pushing code to Github
+
+
+## Meeting 4 - April 18th
+
+### Agenda:
+
+* Review and merge Paul's feature for employer profile management
+* Review and merge Jeremy's unit tests
+* Add two new user stories as issues
+* Add acceptance tests to the issues
+* Discuss using SonarQube to find and repair bugs
+
+### Discussion:
+
+Paul's new feature for employer profile management was reviewed and merged after being checked by other team members. Jeremy's unit tests were also reviewed and merged. Two new user stories were added as issues, and Kadir and Abdel added their respective acceptance tests to the issues. The team discussed using SonarQube to find and repair bugs.
+
+### Action Items:
+
+* Emeka will use SonarQube to find and repair bugs in the codebase in the next meeting.
+
+
+## Meeting 5 - April 19th
+
+### Agenda:
+
+* Review Emeka's code changes for bug fixing
+* Discuss any remaining tasks
+
+### Discussion:
+
+Emeka's code changes for bug fixing were reviewed and merged after being checked by other team members. The team discussed any remaining tasks.
+
+### Action Items:
+
+None.
