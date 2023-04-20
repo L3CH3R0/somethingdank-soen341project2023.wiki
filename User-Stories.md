@@ -208,3 +208,54 @@ Scheduling risks: The interview scheduling process may face unforeseen challenge
 Implement a reliable notification system: Implement a notification system that is reliable, fast, and user-friendly, to ensure that interview invitations and relevant details are communicated accurately and promptly. Use multiple channels, such as email, SMS, or mobile notifications, to increase the chances of successful delivery and provide alternative options for students who may have issues with a specific channel.
 
 Provide clear and concise interview information: Provide clear and concise information about interview dates, times, locations, and instructions, to ensure that students are well informed and prepared for the interview process. Use plain language and avoid technical jargon or ambiguity, to minimize the risk of confusion or misinterpretation. Provide additional resources, such as interview tips or frequently asked questions, to help students prepare for the interview.
+
+
+# User Story 10
+
+10. As an employer, I want to create a detailed company profile on the platform, so that potential candidates can learn about our organization. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/75)
+
+   - Design employer profile page (1 story point) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/76)
+   - Retrieve employer profile from database (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/77)
+   - Update employer profile on database (2 story points) [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/78)
+
+   The total number of story points for this user story is 1 + 2 + 2 = 5 story points
+
+
+## Risk Management
+
+Security risks: The platform may be vulnerable to hacking, malware, or phishing attacks, which may compromise the company profile, potentially leading to financial loss, data breaches, or system failures. Probability: High. Impact: High.
+
+Legal risks: The company profile may contain inaccurate, misleading, or false information, which may violate consumer protection laws, regulations, or ethical standards, potentially leading to legal disputes, fines, or reputational damage. Probability: Moderate. Impact: High.
+
+Reputation risks: The company profile may contain inappropriate, offensive, or unprofessional language, tone, or content, which may harm your reputation, credibility, or brand image. Probability: Moderate. Impact: High.
+
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement secure access and authentication protocols: Implement strong access control measures, such as secure login procedures, role-based permissions, and encryption tools to protect the company profile from unauthorized access or theft. Regularly update and test the platform's security features to ensure they are robust and effective against the latest threats. Train your employees on cybersecurity best practices, such as avoiding phishing scams, using strong passwords, and reporting suspicious activities promptly.
+
+Ensure the company profile is accurate and up-to-date: Ensure that the company profile provides accurate and up-to-date information about your organization, such as its history, mission, vision, values, products, services, and achievements. Avoid using exaggerations, superlatives, or false claims that may mislead or confuse potential candidates. Use clear and concise language to describe your organization's culture, work environment, and career development opportunities, to attract top talent and reduce turnover. Regularly review and update the company profile based on feedback or performance metrics to improve its effectiveness and relevance.
+
+
+
+
+# User Story 11
+
+11. As an admin, I want to be able to manage my own profile on the platform, so that I can clearly indicate my user role and the permissions I have within the system, including access to specific features, user accounts, and data. [View Issue](https://github.com/Abdel1107/somethingdank-soen341project2023/issues/83)
+
+0 story points as Django has built-in admin interface that allows for the management of the data used throughout our application
+
+## Risk Management
+
+Security risks: The admin's profile may be vulnerable to hacking, phishing, or social engineering attacks, which may compromise sensitive user data, system functionality, or financial transactions. Probability: High. Impact: High.
+
+Legal risks: The admin's profile may contain inaccurate, unauthorized, or misleading information, which may violate privacy laws, intellectual property rights, or contractual obligations, potentially leading to legal disputes, penalties, or reputational damage. Probability: Moderate. Impact: High.
+
+Reputation risks: The admin's profile may contain inappropriate, offensive, or unprofessional language, tone, or content, which may harm the platform's reputation, credibility, or brand image. Probability: Moderate. Impact: High.
+
+
+### Two countermeasures that could help mitigate these risks are:
+
+Implement strong authentication and authorization protocols: Implement multi-factor authentication, access control lists, and other security measures to ensure that only authorized admins can access and modify their profiles. Regularly review and update the system's security policies and procedures to ensure they are up-to-date and effective against emerging threats. Provide training and awareness programs for admins on cybersecurity best practices, such as password management, email security, and phishing prevention.
+
+Enforce data privacy and compliance standards: Ensure that the platform complies with applicable privacy laws and regulations, such as GDPR, CCPA, or HIPAA. Provide clear and concise privacy notices and consent forms to users, outlining how their data will be collected, used, and stored. Implement data access controls, data retention policies, and data breach notification procedures to protect sensitive user data. Regularly review and audit the system's data handling practices to ensure they comply with industry standards and best practices.
