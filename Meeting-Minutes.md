@@ -250,7 +250,7 @@ Paul provided an update on his progress with implementing profile management for
 
 ### Discussion:
 
-The team rehearsed the final presentation slides.
+The team practiced their final presentation slides to ensure a successful delivery. By reviewing the content, refining their delivery, and identifying potential issues, the team can communicate their work effectively and deliver a polished presentation.
 
 ### Action Items:
 
@@ -269,7 +269,7 @@ The team rehearsed the final presentation slides.
 
 ### Discussion:
 
-Paul's new feature for employer profile management was reviewed and merged after being checked by other team members. Jeremy's unit tests were also reviewed and merged. Two new user stories were added as issues, and Kadir and Abdel added their respective acceptance tests to the issues. The team discussed using SonarQube to find and repair bugs.
+Paul's [pull request](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/79) containing a new feature for employer profile management was reviewed and merged after being checked by other team members. Jeremy's [pull request](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/81) containing unit tests was also reviewed and merged. Two new user stories were added as issues, and [Kadir](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/82) and [Abdel](https://github.com/L3CH3R0/somethingdank-soen341project2023/issues/84) added their respective acceptance tests to the issues. The team then discussed using SonarQube to find and repair bugs.
 
 ### Action Items:
 
@@ -285,7 +285,7 @@ Paul's new feature for employer profile management was reviewed and merged after
 
 ### Discussion:
 
-Emeka's code changes for bug fixing were reviewed and merged after being checked by other team members. The team discussed any remaining tasks.
+Emeka's [pull request](https://github.com/L3CH3R0/somethingdank-soen341project2023/pull/87) containing code changes for bug fixing were reviewed and merged after being checked by other team members. The team then discussed any remaining tasks.
 
 ### Action Items:
 
